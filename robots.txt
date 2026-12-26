@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jufang.nhpwr.com/sitemap.xml

@@ -1,0 +1,128 @@
+{
+ "site": "https://jufang.nhpwr.com",
+ "name": "无局放电源",
+ "company": "济南能华机电设备有限公司",
+ "updated": "2026-12-26",
+ "pages": 3042,
+ "products": 1000,
+ "cases": 1000,
+ "articles": 1000,
+ "keywords": [
+  "无局放电源",
+  "局放试验电源",
+  "无局放变频电源",
+  "局放耐压试验装置",
+  "电缆局放试验系统"
+ ],
+ "sections": [
+  {
+   "name": "无局放变频电源",
+   "url": "https://jufang.nhpwr.com/products/pd-free-vfd/"
+  },
+  {
+   "name": "局放试验电源",
+   "url": "https://jufang.nhpwr.com/products/pd-test-power/"
+  },
+  {
+   "name": "无局放串联谐振装置",
+   "url": "https://jufang.nhpwr.com/products/series-resonant/"
+  },
+  {
+   "name": "无局放励磁变压器",
+   "url": "https://jufang.nhpwr.com/products/excitation-transformer/"
+  },
+  {
+   "name": "电缆局放试验系统",
+   "url": "https://jufang.nhpwr.com/products/cable-pd-system/"
+  },
+  {
+   "name": "无局放隔离滤波电源",
+   "url": "https://jufang.nhpwr.com/products/isolation-filter/"
+  },
+  {
+   "name": "交联电缆",
+   "url": "https://jufang.nhpwr.com/cases/xlpe-cable/"
+  },
+  {
+   "name": "GIS 组合电器",
+   "url": "https://jufang.nhpwr.com/cases/gis/"
+  },
+  {
+   "name": "电力变压器",
+   "url": "https://jufang.nhpwr.com/cases/power-transformer/"
+  },
+  {
+   "name": "互感器",
+   "url": "https://jufang.nhpwr.com/cases/instrument-transformer/"
+  },
+  {
+   "name": "高压开关柜",
+   "url": "https://jufang.nhpwr.com/cases/switchgear/"
+  },
+  {
+   "name": "汽轮与水轮发电机",
+   "url": "https://jufang.nhpwr.com/cases/generator/"
+  },
+  {
+   "name": "高压电机",
+   "url": "https://jufang.nhpwr.com/cases/hv-motor/"
+  },
+  {
+   "name": "绝缘子与套管",
+   "url": "https://jufang.nhpwr.com/cases/bushing-insulator/"
+  },
+  {
+   "name": "并联电容器",
+   "url": "https://jufang.nhpwr.com/cases/power-capacitor/"
+  },
+  {
+   "name": "电抗器",
+   "url": "https://jufang.nhpwr.com/cases/reactor/"
+  },
+  {
+   "name": "光伏与风电",
+   "url": "https://jufang.nhpwr.com/cases/pv-wind/"
+  },
+  {
+   "name": "轨道交通牵引供电",
+   "url": "https://jufang.nhpwr.com/cases/rail-transit/"
+  },
+  {
+   "name": "核电与常规岛",
+   "url": "https://jufang.nhpwr.com/cases/nuclear/"
+  },
+  {
+   "name": "高校与科研实验室",
+   "url": "https://jufang.nhpwr.com/cases/lab-research/"
+  },
+  {
+   "name": "军工与航天",
+   "url": "https://jufang.nhpwr.com/cases/aerospace-defense/"
+  },
+  {
+   "name": "选型指南",
+   "url": "https://jufang.nhpwr.com/news/selection/"
+  },
+  {
+   "name": "试验方法与标准",
+   "url": "https://jufang.nhpwr.com/news/method/"
+  },
+  {
+   "name": "现场故障诊断",
+   "url": "https://jufang.nhpwr.com/news/fault/"
+  },
+  {
+   "name": "采购与验收",
+   "url": "https://jufang.nhpwr.com/news/procurement/"
+  },
+  {
+   "name": "运维与安全",
+   "url": "https://jufang.nhpwr.com/news/operation/"
+  }
+ ],
+ "contact": {
+  "tel": "0531-68684888",
+  "mobile": "18766446695",
+  "email": "18766446695@163.com"
+ }
+}

@@ -1,0 +1,38 @@
+# 济南能华机电设备有限公司 · 无局放电源
+
+> 面向 35–500 kV 电缆、GIS、变压器与互感器局放试验的无局放电源：背景局放 ≤5 pC，0.1–300 Hz 调频，容量 3–2000 kVA，含串联谐振与励磁配套。
+
+## 产品中心
+- [无局放变频电源](https://jufang.nhpwr.com/products/pd-free-vfd/)：0.1–300 Hz 连续调频，输出隔离、屏蔽、滤波一体，作为局放试验的低压激励源（211 个型号）
+- [局放试验电源](https://jufang.nhpwr.com/products/pd-test-power/)：高压侧直接输出 50–350 kV，内置无局放套管与耦合电容，适合被试品电容量小的试验（149 个型号）
+- [无局放串联谐振装置](https://jufang.nhpwr.com/products/series-resonant/)：电抗器 + 励磁变 + 变频源成套，Q 值 30–80，长电缆与大容量被试品的首选方案（161 个型号）
+- [无局放励磁变压器](https://jufang.nhpwr.com/products/excitation-transformer/)：低压侧接变频源、高压侧串谐振回路，环氧浇注无局放结构，局放 ≤5 pC（168 个型号）
+- [电缆局放试验系统](https://jufang.nhpwr.com/products/cable-pd-system/)：变频源 + 励磁变 + 电抗器 + 分压器 + 局放仪一体集成，出厂前整系统校准（139 个型号）
+- [无局放隔离滤波电源](https://jufang.nhpwr.com/products/isolation-filter/)：为试验室与现场试验提供洁净电源，抑制 3–500 kHz 传导干扰，背景 ≤2 pC（172 个型号）
+
+## 应用案例
+- [交联电缆](https://jufang.nhpwr.com/cases/xlpe-cable/)：GB/T 12706.2、GB 50150、IEC 60840
+- [GIS 组合电器](https://jufang.nhpwr.com/cases/gis/)：GB 7674、GB/T 7354、IEC 62271-203
+- [电力变压器](https://jufang.nhpwr.com/cases/power-transformer/)：GB 1094.3、GB/T 7354、IEC 60076-3
+- [互感器](https://jufang.nhpwr.com/cases/instrument-transformer/)：GB 20840.1、GB/T 7354
+- [高压开关柜](https://jufang.nhpwr.com/cases/switchgear/)：GB 3906、DL/T 404
+- [汽轮与水轮发电机](https://jufang.nhpwr.com/cases/generator/)：GB/T 7064、GB/T 20833.1、IEC 60034-27
+- [高压电机](https://jufang.nhpwr.com/cases/hv-motor/)：GB/T 755、GB/T 20833.2
+- [绝缘子与套管](https://jufang.nhpwr.com/cases/bushing-insulator/)：GB/T 4109、GB/T 7354
+- [并联电容器](https://jufang.nhpwr.com/cases/power-capacitor/)：GB/T 11024、GB 50150
+- [电抗器](https://jufang.nhpwr.com/cases/reactor/)：GB/T 1094.6、GB 50150
+- [光伏与风电](https://jufang.nhpwr.com/cases/pv-wind/)：GB/T 19964、NB/T 31054、GB 50150
+- [轨道交通牵引供电](https://jufang.nhpwr.com/cases/rail-transit/)：TB/T 2803、GB 50157、GB 50150
+- [核电与常规岛](https://jufang.nhpwr.com/cases/nuclear/)：NB/T 20008、GB/T 7354、IEEE 400
+- [高校与科研实验室](https://jufang.nhpwr.com/cases/lab-research/)：GB/T 7354、IEC 60270
+- [军工与航天](https://jufang.nhpwr.com/cases/aerospace-defense/)：GJB 360B、GJB 150A、GB/T 7354
+
+## 技术文章
+- [选型指南](https://jufang.nhpwr.com/news/selection/)
+- [试验方法与标准](https://jufang.nhpwr.com/news/method/)
+- [现场故障诊断](https://jufang.nhpwr.com/news/fault/)
+- [采购与验收](https://jufang.nhpwr.com/news/procurement/)
+- [运维与安全](https://jufang.nhpwr.com/news/operation/)
+
+## 联系
+- 电话 0531-68684888，手机/微信 18766446695，济南市高新区联合财富广场1号楼1506
