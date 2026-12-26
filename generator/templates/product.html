@@ -1,0 +1,117 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="banner">
+  <div class="pattern"></div>
+  <div class="wrap bp">
+    <div>
+      <div class="crumb"><a href="{{ base }}/">{% if lang=='zh' %}首页{% else %}Home{% endif %}</a><span>/</span><a href="{{ base }}/products/">{% if lang=='zh' %}产品中心{% else %}Products{% endif %}</a><span>/</span><a href="{{ base }}/products/{{ p.cat_slug }}/">{{ p.series_name }}</a><span>/</span><span>{{ p.model }}</span></div>
+      <h1>{{ h1 }}</h1>
+      <p class="b-sub">{{ desc }}</p>
+      <div class="b-meta">
+        <span>{% if lang=='zh' %}型号{% else %}Model{% endif %} <b>{{ p.model }}</b></span>
+        <span>{{ p.cap }} kVA / {{ p.kv }} kV / {{ p.amp }} A</span>
+        <span>{{ p.series_name }}</span>
+      </div>
+    </div>
+    <div class="b-img"><img src="{{ base }}/assets/img/{{ p.img_ban }}.webp" alt="{{ p.model }} {{ p.series_name }}" width="900" height="675"></div>
+  </div>
+</section>
+
+<div class="layout">
+  <main>
+    <div class="prose">
+      <h2>{% if lang=='zh' %}产品概述{% else %}Overview{% endif %}</h2>
+      {% for para in c.overview %}<p class="lead">{{ para }}</p>{% endfor %}
+      <div class="keybox">
+        <div class="kb-h">{% if lang=='zh' %}AI 摘要 / KEY FACTS{% else %}KEY FACTS{% endif %}</div>
+        <p>{{ key_summary }}</p>
+        <ul>
+          <li><b>{% if lang=='zh' %}额定：{% else %}Rating:{% endif %}</b>{{ p.cap }} kVA · 0–{{ p.kv }} kV · {{ p.amp }} A</li>
+          <li><b>{% if lang=='zh' %}频率：{% else %}Frequency:{% endif %}</b>{{ c.freq }} · {% if lang=='zh' %}背景局放{% else %}PD level{% endif %} ≤{{ p.pd }} pC</li>
+          <li><b>{% if lang=='zh' %}结构：{% else %}Build:{% endif %}</b>{{ p.series.cool }} · {{ p.structure }}</li>
+        </ul>
+      </div>
+
+      <h2>{% if lang=='zh' %}技术参数{% else %}Specifications{% endif %}</h2>
+      <div class="table-wrap"><table class="spec-table">
+        {% for k,v in c.params %}<tr><th>{{ k }}</th><td>{{ v }}</td></tr>{% endfor %}
+      </table></div>
+      <p>{% if lang=='zh' %}表中为额定条件下的保证值；背景局放对应屏蔽室、1.0 倍额定电压条件，现场测量值受接地与干扰环境影响。{% else %}Values are guaranteed at rated conditions; PD level refers to a shielded hall at 1.0× rated voltage.{% endif %}</p>
+
+      <h2>{% if lang=='zh' %}工作原理与回路{% else %}Principle and circuit{% endif %}</h2>
+      {% for para in c.principle %}<p>{{ para }}</p>{% endfor %}
+
+      <h2>{% if lang=='zh' %}结构与关键设计{% else %}Design{% endif %}</h2>
+      {% for para in c.design %}<p>{{ para }}</p>{% endfor %}
+      <ul>
+        <li>{% if lang=='zh' %}高低压腔体分置，控制地与功率地单点连接{% else %}Separate HV and control compartments, single-point earthing{% endif %}</li>
+        <li>{% if lang=='zh' %}无局放套管与均压环，端部场强 ≤8 kV/cm{% else %}PD-free bushings and grading rings{% endif %}</li>
+        <li>{% if lang=='zh' %}参数掉电保存，支持 USB / Modbus 导出{% else %}Settings retained, USB / Modbus export{% endif %}</li>
+        <li>{% if lang=='zh' %}过流、过压、超温、接地联锁四重保护{% else %}Over-current, over-voltage, over-temperature, earth interlock{% endif %}</li>
+      </ul>
+
+      <h2>{% if lang=='zh' %}应用场景{% else %}Applications{% endif %}</h2>
+      {% for para in c.apps %}<p>{{ para }}</p>{% endfor %}
+
+      <h2>{% if lang=='zh' %}选型要点{% else %}Selection notes{% endif %}</h2>
+      <ol>{% for x in c.select %}<li>{{ x }}</li>{% endfor %}</ol>
+
+      <h2>{% if lang=='zh' %}安装、调试与维护{% else %}Installation & maintenance{% endif %}</h2>
+      <ol>{% for x in c.install %}<li>{{ x }}</li>{% endfor %}</ol>
+
+      <h2>{% if lang=='zh' %}常见问题{% else %}FAQ{% endif %}</h2>
+      <div class="faq">
+        {% for q,a in c.faqs %}
+        <details><summary>{{ q }}</summary><div class="ans">{{ a }}</div></details>
+        {% endfor %}
+      </div>
+
+      <h2>{% if lang=='zh' %}相关型号{% else %}Related models{% endif %}</h2>
+      <div class="grid-3" style="margin-top:16px">
+        {% for r in related_products %}
+        <article class="prod-card">
+          <a class="pc-media" href="{{ base }}{{ r.url }}"><img src="{{ base }}/assets/img/{{ r.img }}.webp" alt="{{ r.model }}" loading="lazy" width="900" height="675"><span class="pc-tag">{{ r.series_name }}</span></a>
+          <div class="pc-body">
+            <a class="pc-title" href="{{ base }}{{ r.url }}">{{ r.title_short }}</a>
+            <div class="pc-foot"><span>{{ r.model }}</span><a class="go" href="{{ base }}{{ r.url }}">{% if lang=='zh' %}参数 →{% else %}Specs →{% endif %}</a></div>
+          </div>
+        </article>
+        {% endfor %}
+      </div>
+
+      <h2>{% if lang=='zh' %}相关技术文章{% else %}Related notes{% endif %}</h2>
+      <ul>
+        {% for n in related_news %}<li><a href="{{ base }}{{ n.url }}">{{ n.title }}</a></li>{% endfor %}
+      </ul>
+    </div>
+  </main>
+  <aside class="aside">
+    <div class="aside-card">
+      <div class="ac-h"><span>{% if lang=='zh' %}该型号询价{% else %}Quote{% endif %}</span><span style="font-size:12px;color:#8fe3ee">{{ p.model }}</span></div>
+      <div class="ac-b">
+        <p>{% if lang=='zh' %}报型号与试品参数，即可获取含税单价、交期与配套清单。{% else %}Send the model and test object data for price and lead time.{% endif %}</p>
+        <div class="aside-tel">{{ co.tel }}</div>
+        <p>{{ co.mobile }}（{% if lang=='zh' %}微信同号{% else %}WeChat{% endif %}）</p>
+        <a class="btn btn-pri" href="{{ base }}/contact/?model={{ p.model }}">{% if lang=='zh' %}提交询价{% else %}Request quote{% endif %}</a>
+      </div>
+    </div>
+    <div class="aside-card">
+      <div class="ac-h"><span>{% if lang=='zh' %}参数速览{% else %}Key data{% endif %}</span></div>
+      <div class="ac-b"><table class="spec-table">
+        <tr><th>{% if lang=='zh' %}容量{% else %}Capacity{% endif %}</th><td>{{ p.cap }} kVA</td></tr>
+        <tr><th>{% if lang=='zh' %}电压{% else %}Voltage{% endif %}</th><td>0–{{ p.kv }} kV</td></tr>
+        <tr><th>{% if lang=='zh' %}电流{% else %}Current{% endif %}</th><td>{{ p.amp }} A</td></tr>
+        <tr><th>{% if lang=='zh' %}背景局放{% else %}PD level{% endif %}</th><td>≤{{ p.pd }} pC</td></tr>
+        <tr><th>{% if lang=='zh' %}频率{% else %}Frequency{% endif %}</th><td>{{ c.freq }}</td></tr>
+        <tr><th>{% if lang=='zh' %}冷却{% else %}Cooling{% endif %}</th><td>{{ p.series.cool }}</td></tr>
+      </table></div>
+    </div>
+    <div class="aside-card">
+      <div class="ac-h"><span>{% if lang=='zh' %}同系列型号{% else %}Same series{% endif %}</span></div>
+      <div class="ac-b aside-list">
+        {% for r in same_series %}<a href="{{ base }}{{ r.url }}"><span>{{ r.model }}</span><span>{{ r.cap }}kVA/{{ r.kv }}kV</span></a>{% endfor %}
+      </div>
+    </div>
+  </aside>
+</div>
+{% endblock %}

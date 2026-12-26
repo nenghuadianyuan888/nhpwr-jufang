@@ -1,0 +1,112 @@
+[
+ {
+  "seq": 1,
+  "date": "2026-12-26",
+  "cat": "selection",
+  "ind": "transformer",
+  "u0": 500,
+  "seed": "daily-2026-12-26-selection-0-transformer-500",
+  "slug": "daily-20261226-selection-1",
+  "title_zh": "500kV 电力变压器局放试验：一体机能否替代分体配置",
+  "title_en": "One-box or two-box configuration for 500 kV Power Transformer PD testing"
+ },
+ {
+  "seq": 2,
+  "date": "2026-12-26",
+  "cat": "method",
+  "ind": "generator",
+  "u0": 15.75,
+  "seed": "daily-2026-12-26-method-1-generator-15.75",
+  "slug": "daily-20261226-method-2",
+  "title_zh": "15.75kV 汽轮与水轮发电机局放试验的环境条件修正方法",
+  "title_en": "Correcting ambient conditions in 15.75 kV Turbo & Hydro Generator PD tests"
+ },
+ {
+  "seq": 3,
+  "date": "2026-12-26",
+  "cat": "fault",
+  "ind": "capacitor",
+  "u0": 35,
+  "seed": "daily-2026-12-26-fault-2-capacitor-35",
+  "slug": "daily-20261226-fault-3",
+  "title_zh": "并联电容器局放试验：背景噪声与真实放电的五分法",
+  "title_en": "Five ways to separate background noise from real discharge in Shunt Capacitor"
+ },
+ {
+  "seq": 4,
+  "date": "2026-12-26",
+  "cat": "procurement",
+  "ind": "rail",
+  "u0": 220,
+  "seed": "daily-2026-12-26-procurement-3-rail-220",
+  "slug": "daily-20261226-procurement-4",
+  "title_zh": "220kV 轨道交通牵引供电试验系统质保与备件条款",
+  "title_en": "Warranty and spares clauses for 220 kV Rail Transit Traction test systems"
+ },
+ {
+  "seq": 5,
+  "date": "2026-12-26",
+  "cat": "operation",
+  "ind": "military",
+  "u0": 28,
+  "seed": "daily-2026-12-26-operation-4-military-28",
+  "slug": "daily-20261226-operation-5",
+  "title_zh": "军工与航天局放试验的应急预案与常见处置",
+  "title_en": "Emergency response for Defence & Aerospace PD testing"
+ },
+ {
+  "seq": 6,
+  "date": "2026-12-26",
+  "cat": "selection",
+  "ind": "transformer",
+  "u0": 220,
+  "seed": "daily-2026-12-26-selection-5-transformer-220",
+  "slug": "daily-20261226-selection-6",
+  "title_zh": "220kV 电力变压器局放试验，直出式与谐振式的成本差在哪",
+  "title_en": "Direct HV versus series resonance for Power Transformer PD tests at 220 kV"
+ },
+ {
+  "seq": 7,
+  "date": "2026-12-26",
+  "cat": "method",
+  "ind": "generator",
+  "u0": 13.8,
+  "seed": "daily-2026-12-26-method-6-generator-13.8",
+  "slug": "daily-20261226-method-7",
+  "title_zh": "汽轮与水轮发电机局放试验中分压器与耦合电容的配合",
+  "title_en": "Matching divider and coupling capacitor for Turbo & Hydro Generator PD tests"
+ },
+ {
+  "seq": 8,
+  "date": "2026-12-26",
+  "cat": "fault",
+  "ind": "capacitor",
+  "u0": 35,
+  "seed": "daily-2026-12-26-fault-7-capacitor-35",
+  "slug": "daily-20261226-fault-8",
+  "title_zh": "35kV 并联电容器试验中途停机的复现与记录",
+  "title_en": "Reproducing and recording an aborted 35 kV Shunt Capacitor test"
+ },
+ {
+  "seq": 9,
+  "date": "2026-12-26",
+  "cat": "procurement",
+  "ind": "rail",
+  "u0": 27.5,
+  "seed": "daily-2026-12-26-procurement-8-rail-27.5",
+  "slug": "daily-20261226-procurement-9",
+  "title_zh": "轨道交通牵引供电局放试验系统采购：技术协议的关键条款",
+  "title_en": "Key clauses in a Rail Transit Traction PD test system contract"
+ },
+ {
+  "seq": 10,
+  "date": "2026-12-26",
+  "cat": "operation",
+  "ind": "military",
+  "u0": 28,
+  "seed": "daily-2026-12-26-operation-9-military-28",
+  "slug": "daily-20261226-operation-10",
+  "title_zh": "28kV 军工与航天试验前后试品的放电与接地",
+  "title_en": "Discharging and earthing before and after 28 kV Defence & Aerospace tests"
+ }
+]

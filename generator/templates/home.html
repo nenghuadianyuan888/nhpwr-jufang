@@ -1,0 +1,149 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="hero">
+  <div class="grid-lines"></div>
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">{% if lang=='zh' %}{{ site.cn_name }} · PD-FREE TEST POWER{% else %}{{ site.en_head|upper }} · PD-FREE TEST POWER{% endif %}</div>
+      <h1>{{ hero_h1|safe }}</h1>
+      <p class="hero-sub">{{ hero_sub }}</p>
+      <div class="hero-acts">
+        <a class="btn btn-pri" href="{{ base }}/products/">{% if lang=='zh' %}查看全部产品{% else %}Browse products{% endif %}</a>
+        <a class="btn btn-ghost" href="{{ base }}/contact/">{% if lang=='zh' %}提交试验工况{% else %}Send your test case{% endif %}</a>
+      </div>
+      <div class="hero-stats">
+        <div><b>{{ stat.products }}</b><span>{% if lang=='zh' %}在售型号{% else %}models{% endif %}</span></div>
+        <div><b>≤5<span> pC</span></b><span>{% if lang=='zh' %}背景局放{% else %}background PD{% endif %}</span></div>
+        <div><b>0.1–300<span> Hz</span></b><span>{% if lang=='zh' %}调频范围{% else %}frequency{% endif %}</span></div>
+        <div><b>3–2000<span> kVA</span></b><span>{% if lang=='zh' %}容量覆盖{% else %}capacity{% endif %}</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="frame"><img src="{{ base }}/assets/img/hero-hall.webp" alt="{% if lang=='zh' %}{{ co.short }}无局放电源装配与整柜产线实拍{% else %}Nenghua PD-free power supply cabinet line{% endif %}" width="1600" height="1200" fetchpriority="high"></div>
+      <div class="glass">
+        <b>{% if lang=='zh' %}典型交付配置{% else %}TYPICAL DELIVERY{% endif %}</b>
+        <ul>
+          <li>{% if lang=='zh' %}变频源 + 励磁变 + 电抗器{% else %}VFD + excitation + reactor{% endif %}</li>
+          <li>{% if lang=='zh' %}无局放套管与均压环{% else %}PD-free bushings, grading rings{% endif %}</li>
+          <li>{% if lang=='zh' %}50 pC 校准脉冲可追溯{% else %}Traceable 50 pC calibration{% endif %}</li>
+          <li>{% if lang=='zh' %}单点接地，抑制地环流{% else %}Single-point earthing{% endif %}</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="trust"><div class="wrap">
+  <div class="item"><span class="ico">◈</span><div><b>{% if lang=='zh' %}背景局放可核验{% else %}Verifiable PD level{% endif %}</b><span>{% if lang=='zh' %}屏蔽室内逐台实测{% else %}measured per unit{% endif %}</span></div></div>
+  <div class="item"><span class="ico">◈</span><div><b>{% if lang=='zh' %}按试品电容选型{% else %}Sized by capacitance{% endif %}</b><span>{% if lang=='zh' %}Q=2πfCU² 核算{% else %}Q = 2πfCU²{% endif %}</span></div></div>
+  <div class="item"><span class="ico">◈</span><div><b>{% if lang=='zh' %}整系统出厂校准{% else %}System-level calibration{% endif %}</b><span>{% if lang=='zh' %}含分压比与刻度系数{% else %}divider and scale factor{% endif %}</span></div></div>
+  <div class="item"><span class="ico">◈</span><div><b>{% if lang=='zh' %}现场调谐服务{% else %}On-site tuning{% endif %}</b><span>{% if lang=='zh' %}首次试验到场支持{% else %}first test supported{% endif %}</span></div></div>
+</div></section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="eyebrow">PRODUCT LINES</div>
+        <h2>{% if lang=='zh' %}按试验方式选产品线{% else %}Product lines by test method{% endif %}</h2>
+        <p>{% if lang=='zh' %}{{ site.intro }}{% else %}{{ site.intro_en }}{% endif %}</p>
+      </div>
+      <a class="more" href="{{ base }}/products/">{% if lang=='zh' %}全部产品与参数{% else %}All products{% endif %} →</a>
+    </div>
+    <div class="grid-3">
+      {% for c in cats %}
+      <a class="cat-card" href="{{ base }}/products/{{ c.slug }}/">
+        <img src="{{ base }}/assets/img/{{ c.img }}.webp" alt="{{ c.name }}" loading="lazy" width="900" height="675">
+        <div class="cc-body">
+          <h3>{{ c.name }}</h3>
+          <p>{{ c.desc }}</p>
+          <div class="cc-meta">{{ c.count }} {% if lang=='zh' %}个型号 · 查看参数{% else %}models · view specs{% endif %}</div>
+        </div>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="eyebrow">SELECTED MODELS</div>
+      <h2>{% if lang=='zh' %}常用型号与参数{% else %}Popular models{% endif %}</h2>
+      <p>{% if lang=='zh' %}按容量与电压档位预配置，背景局放与频率范围逐台标注。{% else %}Pre-configured by capacity and voltage, with PD level and frequency range stated per unit.{% endif %}</p></div>
+      <a class="more" href="{{ base }}/products/">{% if lang=='zh' %}更多型号{% else %}More models{% endif %} →</a>
+    </div>
+    <div class="grid-4">
+      {% for p in featured %}
+      <article class="prod-card">
+        <a class="pc-media" href="{{ base }}{{ p.url }}"><img src="{{ base }}/assets/img/{{ p.img }}.webp" alt="{{ p.model }}" loading="lazy" width="900" height="675"><span class="pc-tag">{{ p.series_name }}</span></a>
+        <div class="pc-body">
+          <a class="pc-title" href="{{ base }}{{ p.url }}">{{ p.title_short }}</a>
+          <div class="pc-specs">
+            <div><span>{% if lang=='zh' %}容量{% else %}Capacity{% endif %}</span><b>{{ p.cap }} kVA</b></div>
+            <div><span>{% if lang=='zh' %}电压{% else %}Voltage{% endif %}</span><b>{{ p.kv }} kV</b></div>
+            <div><span>{% if lang=='zh' %}电流{% else %}Current{% endif %}</span><b>{{ p.amp }} A</b></div>
+            <div><span>{% if lang=='zh' %}局放{% else %}PD{% endif %}</span><b>≤{{ p.pd }} pC</b></div>
+          </div>
+          <div class="pc-foot"><span>{{ p.model }}</span><a class="go" href="{{ base }}{{ p.url }}">{% if lang=='zh' %}参数 →{% else %}Specs →{% endif %}</a></div>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="eyebrow">APPLICATIONS</div>
+      <h2>{% if lang=='zh' %}行业应用与试验方案{% else %}Applications{% endif %}</h2>
+      <p>{% if lang=='zh' %}按行业列出电压等级、试品电容、试验频率与设备配置的对应关系。{% else %}Voltage class, capacitance, frequency and equipment configuration by industry.{% endif %}</p></div>
+      <a class="more" href="{{ base }}/cases/">{% if lang=='zh' %}全部案例{% else %}All cases{% endif %} →</a>
+    </div>
+    <div class="grid-3">
+      {% for a in apps %}
+      <a class="feat" href="{{ base }}/cases/{{ a.slug }}/">
+        <div class="n">{{ a.u0 }}</div>
+        <h3>{{ a.name }}</h3>
+        <p>{{ a.short }}</p>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="eyebrow">TECH NOTES</div>
+      <h2>{% if lang=='zh' %}技术文章与选型笔记{% else %}Technical notes{% endif %}</h2>
+      <p>{% if lang=='zh' %}围绕局放测量回路、频率选择与验收判据的现场经验。{% else %}Field notes on measuring circuits, frequency choice and acceptance criteria.{% endif %}</p></div>
+      <a class="more" href="{{ base }}/news/">{% if lang=='zh' %}全部文章{% else %}All articles{% endif %} →</a>
+    </div>
+    <div class="grid-3">
+      {% for n in latest_news %}
+      <article class="news-card">
+        <span class="nc-cat">{{ n.cat_name }}</span>
+        <a class="nc-title" href="{{ base }}{{ n.url }}">{{ n.title }}</a>
+        <p class="nc-exc">{{ n.excerpt }}</p>
+        <div class="nc-meta"><span>{{ n.date }}</span><span>{{ n.read }} min</span></div>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="cta-strip">
+  <div class="wrap">
+    <div>
+      <h2>{% if lang=='zh' %}把电压等级、试品电容和现场条件发给我们，24 小时内出配置与报价{% else %}Send voltage class, capacitance and site conditions for a configuration within 24 h{% endif %}</h2>
+      <p>{% if lang=='zh' %}需要：被试品类型、电压等级、电容量或电缆长度、试验频率、现场电源与接地条件。{% else %}Test object, voltage class, capacitance or cable length, test frequency, site power and earthing.{% endif %}</p>
+    </div>
+    <div class="acts">
+      <a class="btn btn-pri" href="{{ base }}/contact/">{{ co.mobile }}</a>
+      <a class="btn btn-ghost" href="mailto:{{ co.email }}">{{ co.email }}</a>
+    </div>
+  </div>
+</section>
+{% endblock %}

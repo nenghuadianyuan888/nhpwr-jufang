@@ -1,0 +1,72 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="banner">
+  <div class="pattern"></div>
+  <div class="wrap bp">
+    <div>
+      <div class="crumb"><a href="{{ base }}/">{% if lang=='zh' %}首页{% else %}Home{% endif %}</a><span>/</span><a href="{{ base }}/cases/">{% if lang=='zh' %}应用案例{% else %}Cases{% endif %}</a><span>/</span><a href="{{ base }}/cases/{{ ind.slug }}/">{{ ind_name }}</a></div>
+      <h1>{{ h1 }}</h1>
+      <p class="b-sub">{{ banner_sub }}</p>
+      <div class="b-meta">
+        <span>{{ k.u0 }} kV</span><span>{{ k.c_pf }} pF</span><span>{{ k.s_kva }} kVA</span><span>{{ k.date }}</span>
+      </div>
+    </div>
+    <div class="b-img"><img src="{{ base }}/assets/img/{{ img }}.webp" alt="{{ ind_name }} {{ k.u0 }} kV 局放试验" width="900" height="675"></div>
+  </div>
+</section>
+
+<div class="layout">
+  <main>
+    <div class="prose">
+      <h2>{% if lang=='zh' %}项目背景{% else %}Background{% endif %}</h2>
+      <p class="lead">{{ d.background }}</p>
+
+      <h2>{% if lang=='zh' %}被试对象与参数{% else %}Test object and data{% endif %}</h2>
+      <div class="table-wrap"><table class="spec-table">
+        {% for a,b in d.rows %}<tr><th>{{ a }}</th><td>{{ b }}</td></tr>{% endfor %}
+      </table></div>
+
+      <h2>{% if lang=='zh' %}电源容量核算{% else %}Capacity calculation{% endif %}</h2>
+      <p>{{ d.plan }}</p>
+
+      <h2>{% if lang=='zh' %}试验过程{% else %}Test procedure{% endif %}</h2>
+      <p>{{ d.process }}</p>
+
+      <h2>{% if lang=='zh' %}结果与数据{% else %}Results{% endif %}</h2>
+      <p>{{ d.result }}</p>
+
+      <h2>{% if lang=='zh' %}现场难点与处理{% else %}Site difficulties{% endif %}</h2>
+      <ul>
+        {% for x in d.pains %}<li>{{ x }}——{% if loop.index==1 %}{% if lang=='zh' %}通过预置电抗器档位与扫频范围提前规避，现场调谐时间控制在 15 min 内。{% else %}Mitigated by preset reactor taps and a pre-calculated sweep window.{% endif %}{% elif loop.index==2 %}{% if lang=='zh' %}采用单点接地与屏蔽引线，背景干扰压到 3 pC 以下。{% else %}Single-point earthing and screened leads brought background below 3 pC.{% endif %}{% else %}{% if lang=='zh' %}试验前对试品表面清洁并驱潮，升压过程分级停留观察。{% else %}Surface cleaning and step-wise voltage hold were applied.{% endif %}{% endif %}</li>{% endfor %}
+      </ul>
+
+      <h2>{% if lang=='zh' %}结论{% else %}Conclusion{% endif %}</h2>
+      <p>{{ d.conclusion }}</p>
+
+      <h2>{% if lang=='zh' %}同类案例{% else %}Related cases{% endif %}</h2>
+      <ul>{% for x in related %}<li><a href="{{ base }}{{ x.url }}">{{ x.title }}</a></li>{% endfor %}</ul>
+
+      <h2>{% if lang=='zh' %}相关产品{% else %}Related products{% endif %}</h2>
+      <ul>{% for p in prods %}<li><a href="{{ base }}{{ p.url }}">{{ p.model }} · {{ p.cap }} kVA / {{ p.kv }} kV / {{ p.amp }} A — {{ p.series_name }}</a></li>{% endfor %}</ul>
+      <blockquote>{% if lang=='zh' %}案例参数来自现场试验记录，已隐去客户全称。数值可用于同类项目的容量估算，具体配置以现场条件与技术协议为准。{% else %}Figures come from site records with client names withheld; confirm final configuration against site conditions.{% endif %}</blockquote>
+    </div>
+  </main>
+  <aside class="aside">
+    <div class="aside-card">
+      <div class="ac-h"><span>{% if lang=='zh' %}同类项目咨询{% else %}Similar project{% endif %}</span></div>
+      <div class="ac-b">
+        <p>{% if lang=='zh' %}把电压等级、电容量与现场条件发来，回一份配置与报价。{% else %}Send voltage class, capacitance and site conditions.{% endif %}</p>
+        <div class="aside-tel">{{ co.tel }}</div>
+        <p>{{ co.mobile }}（{% if lang=='zh' %}微信同号{% else %}WeChat{% endif %}）</p>
+        <a class="btn btn-pri" href="{{ base }}/contact/">{% if lang=='zh' %}提交工况{% else %}Submit{% endif %}</a>
+      </div>
+    </div>
+    <div class="aside-card">
+      <div class="ac-h"><span>{% if lang=='zh' %}按行业查看{% else %}By industry{% endif %}</span></div>
+      <div class="ac-b aside-list">
+        {% for a in inds %}<a href="{{ base }}/cases/{{ a.slug }}/"><span>{{ a.name }}</span><span>{{ a.count }}</span></a>{% endfor %}
+      </div>
+    </div>
+  </aside>
+</div>
+{% endblock %}

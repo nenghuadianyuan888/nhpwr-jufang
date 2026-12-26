@@ -1,0 +1,56 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="banner">
+  <div class="pattern"></div>
+  <div class="wrap">
+    <div class="crumb"><a href="{{ base }}/">{% if lang=='zh' %}首页{% else %}Home{% endif %}</a><span>/</span>{% for c in crumb %}<a href="{{ c.url }}">{{ c.name }}</a>{% if not loop.last %}<span>/</span>{% endif %}{% endfor %}</div>
+    <h1>{{ h1|default(banner_title) }}</h1>
+    <p class="b-sub">{{ banner_sub }}</p>
+    <div class="b-meta"><span>{% if lang=='zh' %}案例{% else %}Cases{% endif %} <b>{{ total }}</b></span><span>{% if lang=='zh' %}按行业自动分类{% else %}Grouped by industry{% endif %}</span></div>
+  </div>
+</section>
+
+<div class="layout">
+  <main>
+    <div class="grid-2">
+      {% for k in items %}
+      <article class="news-card">
+        <span class="nc-cat">{{ k.ind_name }}</span>
+        <a class="nc-title" href="{{ base }}{{ k.url }}">{{ k.title }}</a>
+        <p class="nc-exc">{{ k.excerpt }}</p>
+        <div class="nc-meta"><span>{{ k.u0 }} kV · {{ k.s_kva }} kVA</span><span>{{ k.date }}</span></div>
+      </article>
+      {% endfor %}
+    </div>
+    {% if pager %}
+    <div class="pager">
+      {% if pager.prev %}<a href="{{ pager.prev }}">{% if lang=='zh' %}上一页{% else %}Prev{% endif %}</a>{% endif %}
+      {% for x in pager.pages %}{% if x.cur %}<span class="cur">{{ x.n }}</span>{% else %}<a href="{{ x.url }}">{{ x.n }}</a>{% endif %}{% endfor %}
+      {% if pager.next %}<a href="{{ pager.next }}">{% if lang=='zh' %}下一页{% else %}Next{% endif %}</a>{% endif %}
+    </div>
+    {% endif %}
+    <div class="prose" style="margin-top:36px">
+      <h2>{% if lang=='zh' %}案例的组织方式{% else %}How cases are organised{% endif %}</h2>
+      <p>{% if lang=='zh' %}每个案例给出被试对象、电压等级、电容量、试验电压与频率、配置容量与实测局放，数值按 Q=2πfCU² 核算，可直接作为同类型项目选型参考。案例按行业自动归档，同一行业内按电压等级与容量递增排列。{% else %}Each case states the test object, voltage class, capacitance, test voltage and frequency, configured capacity and measured PD, with all figures derived from Q = 2πfCU².{% endif %}</p>
+    </div>
+  </main>
+  <aside class="aside">
+    <div class="aside-card">
+      <div class="ac-h"><span>{% if lang=='zh' %}按行业查看{% else %}By industry{% endif %}</span></div>
+      <div class="ac-b aside-list">
+        <a href="{{ base }}/cases/"><span>{% if lang=='zh' %}全部案例{% else %}All cases{% endif %}</span><span>{{ stat.cases }}</span></a>
+        {% for a in inds %}<a href="{{ base }}/cases/{{ a.slug }}/"><span>{{ a.name }}</span><span>{{ a.count }}</span></a>{% endfor %}
+      </div>
+    </div>
+    <div class="aside-card">
+      <div class="ac-h"><span>{% if lang=='zh' %}同类项目配置{% else %}Similar configuration{% endif %}</span></div>
+      <div class="ac-b">
+        <p>{% if lang=='zh' %}把被试品类型、电压等级与电容量发来，回一份含容量核算的配置表。{% else %}Send test object, voltage class and capacitance for a configuration sheet.{% endif %}</p>
+        <div class="aside-tel">{{ co.tel }}</div>
+        <p>{{ co.mobile }}（{% if lang=='zh' %}微信同号{% else %}WeChat{% endif %}）</p>
+        <a class="btn btn-pri" href="{{ base }}/contact/">{% if lang=='zh' %}联系工程师{% else %}Contact engineer{% endif %}</a>
+      </div>
+    </div>
+  </aside>
+</div>
+{% endblock %}
