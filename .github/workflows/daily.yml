@@ -1,0 +1,120 @@
+name: daily-publish
+
+# 每天 06:40（Asia/Shanghai = UTC 22:40）在 GitHub 服务器上自动发布 10 篇文章
+on:
+  schedule:
+    - cron: "40 22 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 取出站点（main）
+        uses: actions/checkout@v4
+        with:
+          path: site_out
+          fetch-depth: 1
+
+      - name: 取出生成器（gen）
+        uses: actions/checkout@v4
+        with:
+          path: gen
+          ref: gen
+          fetch-depth: 1
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: 安装依赖
+        run: pip install --quiet jinja2
+
+      - name: 生成当日 10 篇文章
+        working-directory: gen
+        run: |
+          python3 generator/make_daily.py --n 10 | tee /tmp/new.json
+          python3 -c "import json;print('articles', len(json.load(open('/tmp/new.json'))))"
+
+      - name: 构建中英双语站
+        working-directory: gen
+        env:
+          JF_LANG: both
+          JF_OUT: ${{ github.workspace }}/site_out
+        run: python3 generator/build.py
+
+      - name: 清理英文站重复文件
+        run: rm -f site_out/en/CNAME site_out/en/.nojekyll
+
+      - name: 提交并推送站点
+        working-directory: site_out
+        run: |
+          git config user.name nenghuadianyuan888
+          git config user.email nenghuadianyuan888@users.noreply.github.com
+          git add -A
+          if git diff --cached --quiet; then
+            echo "站点无变更"
+          else
+            git commit -q -m "daily: +10 articles $(TZ=Asia/Shanghai date +%F)"
+            git push -q origin HEAD:main
+            echo "pushed $(git rev-parse --short HEAD)"
+          fi
+
+      - name: 回写 daily.json 到 gen 分支
+        working-directory: gen
+        run: |
+          git config user.name nenghuadianyuan888
+          git config user.email nenghuadianyuan888@users.noreply.github.com
+          git add generator/daily.json
+          if git diff --cached --quiet; then
+            echo "daily.json 无变化"
+          else
+            git commit -q -m "daily: record $(TZ=Asia/Shanghai date +%F)"
+            git push -q origin HEAD:gen
+          fi
+
+      - name: 等待页面上线并推送 IndexNow
+        run: |
+          python3 - <<'PY'
+          import json, time, urllib.request
+          BASE = "https://jufang.nhpwr.com"
+          KEY = "fe787c74802a0fe86c1f8f0bca2b09d2"
+          items = json.load(open("/tmp/new.json", encoding="utf-8"))
+          urls = [BASE + "/", BASE + "/news/", BASE + "/en/", BASE + "/en/news/",
+                  BASE + "/sitemap.xml", BASE + "/en/sitemap.xml"]
+          for it in items:
+              urls.append(f"{BASE}/news/{it['cat']}/{it['slug']}/")
+              urls.append(f"{BASE}/en/news/{it['cat']}/{it['slug']}/")
+          urls = list(dict.fromkeys(urls))
+
+          def ok(u):
+              try:
+                  req = urllib.request.Request(u, method="HEAD", headers={"User-Agent": "Mozilla/5.0"})
+                  with urllib.request.urlopen(req, timeout=20) as r:
+                      return r.status == 200
+              except Exception:
+                  return False
+
+          t0 = time.time()
+          while time.time() - t0 < 300:
+              if all(ok(f"{BASE}/news/{i['cat']}/{i['slug']}/") for i in items):
+                  print("pages live in %.0fs" % (time.time() - t0)); break
+              time.sleep(20)
+          else:
+              print("pages not confirmed live, submit anyway")
+
+          payload = json.dumps({"host": "jufang.nhpwr.com", "key": KEY,
+                                "keyLocation": f"{BASE}/{KEY}.txt",
+                                "urlList": urls}).encode()
+          req = urllib.request.Request("https://api.indexnow.org/indexnow", data=payload, method="POST",
+                                       headers={"Content-Type": "application/json; charset=utf-8"})
+          with urllib.request.urlopen(req, timeout=60) as r:
+              print("indexnow", r.status, len(urls), "urls")
+          PY
