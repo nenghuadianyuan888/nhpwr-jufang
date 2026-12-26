@@ -146,9 +146,18 @@ def main():
     ap.add_argument("--n", type=int, default=10)
     ap.add_argument("--date", default=datetime.date.today().isoformat())
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--force", action="store_true", help="当日已有文章时仍然再生成一批")
     args = ap.parse_args()
 
     existing = json.load(open(DAILY_PATH, encoding="utf-8")) if os.path.exists(DAILY_PATH) else []
+    if not args.force:
+        same = [d for d in existing if d.get("date") == args.date]
+        if same:
+            # 幂等保护：同一天重复触发（重跑 workflow）时不再生成，避免 slug 冲突与重复 URL
+            print(json.dumps([dict(slug=d["slug"], cat=d["cat"], title=d.get("title_zh", ""),
+                                   title_en=d.get("title_en", "")) for d in same], ensure_ascii=False))
+            print(f"skip: {args.date} 已生成 {len(same)} 篇", file=sys.stderr)
+            return
     used_titles = {d["title_zh"] for d in existing} | {d.get("title_en", "") for d in existing}
     for a in JA.plan("zh") + JA.plan("en"):
         used_titles.add(a["title"])
