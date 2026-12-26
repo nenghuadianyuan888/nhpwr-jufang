@@ -778,6 +778,8 @@ class Builder:
             self.write_404()
         else:
             self.write_sitemap("sitemap.xml", self.urls)
+            # 英文新闻 sitemap（Google/Bing 均可单独提交）
+            self.write_sitemap("sitemap-news.xml", [u for u in self.urls if u[0].startswith("/news")])
             open(os.path.join(self.out, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nSitemap: {BASE_URL}/en/sitemap.xml\n")
             open(os.path.join(self.out, "CNAME"), "w").write("jufang.nhpwr.com\n")
             open(os.path.join(self.out, ".nojekyll"), "w").write("")
