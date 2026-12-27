@@ -108,5 +108,115 @@
   "slug": "daily-20261226-operation-10",
   "title_zh": "28kV 军工与航天试验前后试品的放电与接地",
   "title_en": "Discharging and earthing before and after 28 kV Defence & Aerospace tests"
+ },
+ {
+  "seq": 11,
+  "date": "2026-12-27",
+  "cat": "selection",
+  "ind": "reactor",
+  "u0": 66,
+  "seed": "daily-2026-12-27-selection-0-reactor-66",
+  "slug": "daily-20261227-selection-1",
+  "title_zh": "电抗器局放电源 Q 值与励磁容量的换算表怎么用",
+  "title_en": "Using circuit Q to size excitation for Reactor PD supplies"
+ },
+ {
+  "seq": 12,
+  "date": "2026-12-27",
+  "cat": "method",
+  "ind": "nuclear",
+  "u0": 110,
+  "seed": "daily-2026-12-27-method-1-nuclear-110",
+  "slug": "daily-20261227-method-2",
+  "title_zh": "核电与常规岛局放试验：110kV 下测量系统的搭建顺序",
+  "title_en": "Nuclear & Conventional Island PD test at 110 kV: the order to build the measuring circuit"
+ },
+ {
+  "seq": 13,
+  "date": "2026-12-27",
+  "cat": "fault",
+  "ind": "xlpe",
+  "u0": 290,
+  "seed": "daily-2026-12-27-fault-2-xlpe-290",
+  "slug": "daily-20261227-fault-3",
+  "title_zh": "290kV 交联电缆试验电源保护动作的排查顺序",
+  "title_en": "Troubleshooting supply protection trips in 290 kV XLPE Cable tests"
+ },
+ {
+  "seq": 14,
+  "date": "2026-12-27",
+  "cat": "procurement",
+  "ind": "ctpt",
+  "u0": 12,
+  "seed": "daily-2026-12-27-procurement-3-ctpt-12",
+  "slug": "daily-20261227-procurement-4",
+  "title_zh": "互感器局放电源采购：背景局放指标怎么写才可验收",
+  "title_en": "Writing a verifiable background PD clause for Instrument Transformer supplies"
+ },
+ {
+  "seq": 15,
+  "date": "2026-12-27",
+  "cat": "operation",
+  "ind": "motor",
+  "u0": 6,
+  "seed": "daily-2026-12-27-operation-4-motor-6",
+  "slug": "daily-20261227-operation-5",
+  "title_zh": "6kV 高压电机试验设备的绝缘监督周期",
+  "title_en": "Insulation supervision intervals for 6 kV HV Motor test equipment"
+ },
+ {
+  "seq": 16,
+  "date": "2026-12-27",
+  "cat": "selection",
+  "ind": "reactor",
+  "u0": 66,
+  "seed": "daily-2026-12-27-selection-5-reactor-66",
+  "slug": "daily-20261227-selection-6",
+  "title_zh": "给电抗器配局放电源：容量、频率下限与过载三个数怎么定",
+  "title_en": "Capacity, frequency floor and overload: three numbers for Reactor PD supplies"
+ },
+ {
+  "seq": 17,
+  "date": "2026-12-27",
+  "cat": "method",
+  "ind": "nuclear",
+  "u0": 110,
+  "seed": "daily-2026-12-27-method-6-nuclear-110",
+  "slug": "daily-20261227-method-7",
+  "title_zh": "110kV 核电与常规岛局放试验的抗干扰布线与接地",
+  "title_en": "Wiring and earthing against interference in 110 kV Nuclear & Conventional Island PD tests"
+ },
+ {
+  "seq": 18,
+  "date": "2026-12-27",
+  "cat": "fault",
+  "ind": "xlpe",
+  "u0": 18,
+  "seed": "daily-2026-12-27-fault-7-xlpe-18",
+  "slug": "daily-20261227-fault-8",
+  "title_zh": "交联电缆局放试验接地回路故障的现场判断",
+  "title_en": "Judging earth path faults on site during XLPE Cable PD tests"
+ },
+ {
+  "seq": 19,
+  "date": "2026-12-27",
+  "cat": "procurement",
+  "ind": "ctpt",
+  "u0": 252,
+  "seed": "daily-2026-12-27-procurement-8-ctpt-252",
+  "slug": "daily-20261227-procurement-9",
+  "title_zh": "252kV 互感器试验设备招标参数的设定边界",
+  "title_en": "Setting tender parameters for 252 kV Instrument Transformer test equipment"
+ },
+ {
+  "seq": 20,
+  "date": "2026-12-27",
+  "cat": "operation",
+  "ind": "motor",
+  "u0": 6,
+  "seed": "daily-2026-12-27-operation-9-motor-6",
+  "slug": "daily-20261227-operation-10",
+  "title_zh": "高压电机局放试验室的环境与接地维护",
+  "title_en": "Hall environment and earthing upkeep for HV Motor PD testing"
  }
 ]
