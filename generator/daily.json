@@ -218,5 +218,115 @@
   "slug": "daily-20261227-operation-10",
   "title_zh": "高压电机局放试验室的环境与接地维护",
   "title_en": "Hall environment and earthing upkeep for HV Motor PD testing"
+ },
+ {
+  "seq": 21,
+  "date": "2026-12-28",
+  "cat": "selection",
+  "ind": "gis",
+  "u0": 363,
+  "seed": "daily-2026-12-28-selection-0-gis-363",
+  "slug": "daily-20261228-selection-1",
+  "title_zh": "363kV GIS 组合电器试验设备的一次性配置思路",
+  "title_en": "A one-pass equipment list for 363 kV GIS Switchgear PD testing"
+ },
+ {
+  "seq": 22,
+  "date": "2026-12-28",
+  "cat": "method",
+  "ind": "switchgear",
+  "u0": 40.5,
+  "seed": "daily-2026-12-28-method-1-switchgear-40.5",
+  "slug": "daily-20261228-method-2",
+  "title_zh": "40.5kV 高压开关柜局放测量的校准与复核流程",
+  "title_en": "Calibration and re-check routine for 40.5 kV HV Switchgear PD measurement"
+ },
+ {
+  "seq": 23,
+  "date": "2026-12-28",
+  "cat": "fault",
+  "ind": "bushing",
+  "u0": 40.5,
+  "seed": "daily-2026-12-28-fault-2-bushing-40.5",
+  "slug": "daily-20261228-fault-3",
+  "title_zh": "绝缘子与套管局放试验谐振点找不到的六种原因",
+  "title_en": "Six reasons a Bushing & Insulator PD circuit will not find resonance"
+ },
+ {
+  "seq": 24,
+  "date": "2026-12-28",
+  "cat": "procurement",
+  "ind": "pv",
+  "u0": 66,
+  "seed": "daily-2026-12-28-procurement-3-pv-66",
+  "slug": "daily-20261228-procurement-4",
+  "title_zh": "66kV 光伏与风电试验设备的总拥有成本测算",
+  "title_en": "Total cost of ownership for 66 kV PV & Wind test equipment"
+ },
+ {
+  "seq": 25,
+  "date": "2026-12-28",
+  "cat": "operation",
+  "ind": "lab",
+  "u0": 100,
+  "seed": "daily-2026-12-28-operation-4-lab-100",
+  "slug": "daily-20261228-operation-5",
+  "title_zh": "高校与科研实验室局放试验现场作业的安全管控要点",
+  "title_en": "Safety control points for on-site University & Research Lab PD testing"
+ },
+ {
+  "seq": 26,
+  "date": "2026-12-28",
+  "cat": "selection",
+  "ind": "gis",
+  "u0": 363,
+  "seed": "daily-2026-12-28-selection-5-gis-363",
+  "slug": "daily-20261228-selection-6",
+  "title_zh": "GIS 组合电器无局放电源选型：从试验大纲倒推设备参数",
+  "title_en": "Choosing a PD-free supply for GIS Switchgear from the test procedure backwards"
+ },
+ {
+  "seq": 27,
+  "date": "2026-12-28",
+  "cat": "method",
+  "ind": "switchgear",
+  "u0": 24,
+  "seed": "daily-2026-12-28-method-6-switchgear-24",
+  "slug": "daily-20261228-method-7",
+  "title_zh": "高压开关柜局放试验：脉冲电流法的量程与灵敏度设置",
+  "title_en": "Range and sensitivity settings for the pulse current method on HV Switchgear"
+ },
+ {
+  "seq": 28,
+  "date": "2026-12-28",
+  "cat": "fault",
+  "ind": "bushing",
+  "u0": 550,
+  "seed": "daily-2026-12-28-fault-7-bushing-550",
+  "slug": "daily-20261228-fault-8",
+  "title_zh": "550kV 绝缘子与套管试验后试品复测的比对要点",
+  "title_en": "Re-test comparison points after a 550 kV Bushing & Insulator test"
+ },
+ {
+  "seq": 29,
+  "date": "2026-12-28",
+  "cat": "procurement",
+  "ind": "pv",
+  "u0": 110,
+  "seed": "daily-2026-12-28-procurement-8-pv-110",
+  "slug": "daily-20261228-procurement-9",
+  "title_zh": "光伏与风电局放电源供应商比价：五项拆分法",
+  "title_en": "Five-line comparison when PV & Wind PD supply quotes differ"
+ },
+ {
+  "seq": 30,
+  "date": "2026-12-28",
+  "cat": "operation",
+  "ind": "lab",
+  "u0": 100,
+  "seed": "daily-2026-12-28-operation-9-lab-100",
+  "slug": "daily-20261228-operation-10",
+  "title_zh": "100kV 高校与科研实验室试验人员的资格与复训要求",
+  "title_en": "Competence and refresher requirements for 100 kV University & Research Lab test staff"
  }
 ]
