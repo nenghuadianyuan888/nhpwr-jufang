@@ -328,5 +328,115 @@
   "slug": "daily-20261228-operation-10",
   "title_zh": "100kV 高校与科研实验室试验人员的资格与复训要求",
   "title_en": "Competence and refresher requirements for 100 kV University & Research Lab test staff"
+ },
+ {
+  "seq": 31,
+  "date": "2026-12-29",
+  "cat": "selection",
+  "ind": "capacitor",
+  "u0": 66,
+  "seed": "daily-2026-12-29-selection-0-capacitor-66",
+  "slug": "daily-20261229-selection-1",
+  "title_zh": "并联电容器局放试验电源的频段覆盖与试品长度关系",
+  "title_en": "Frequency coverage versus test object length for Shunt Capacitor PD supplies"
+ },
+ {
+  "seq": 32,
+  "date": "2026-12-29",
+  "cat": "method",
+  "ind": "rail",
+  "u0": 27.5,
+  "seed": "daily-2026-12-29-method-1-rail-27.5",
+  "slug": "daily-20261229-method-2",
+  "title_zh": "轨道交通牵引供电局放试验：起始电压、熄灭电压的判别细节",
+  "title_en": "Inception and extinction voltage: practical discrimination for Rail Transit Traction"
+ },
+ {
+  "seq": 33,
+  "date": "2026-12-29",
+  "cat": "fault",
+  "ind": "military",
+  "u0": 50,
+  "seed": "daily-2026-12-29-fault-2-military-50",
+  "slug": "daily-20261229-fault-3",
+  "title_zh": "50kV 军工与航天试验电压波形异常的溯源方法",
+  "title_en": "Tracing waveform distortion in 50 kV Defence & Aerospace tests"
+ },
+ {
+  "seq": 34,
+  "date": "2026-12-29",
+  "cat": "procurement",
+  "ind": "transformer",
+  "u0": 330,
+  "seed": "daily-2026-12-29-procurement-3-transformer-330",
+  "slug": "daily-20261229-procurement-4",
+  "title_zh": "电力变压器局放试验系统验收测试的第三方见证",
+  "title_en": "Third-party witness testing of a Power Transformer PD test system"
+ },
+ {
+  "seq": 35,
+  "date": "2026-12-29",
+  "cat": "operation",
+  "ind": "generator",
+  "u0": 15.75,
+  "seed": "daily-2026-12-29-operation-4-generator-15.75",
+  "slug": "daily-20261229-operation-5",
+  "title_zh": "15.75kV 汽轮与水轮发电机试验的操作票与监护分工",
+  "title_en": "Permit and supervision split for 15.75 kV Turbo & Hydro Generator tests"
+ },
+ {
+  "seq": 36,
+  "date": "2026-12-29",
+  "cat": "selection",
+  "ind": "capacitor",
+  "u0": 66,
+  "seed": "daily-2026-12-29-selection-5-capacitor-66",
+  "slug": "daily-20261229-selection-6",
+  "title_zh": "66kV 并联电容器试验电源余量留给谁",
+  "title_en": "How much margin does a 66 kV Shunt Capacitor PD supply need"
+ },
+ {
+  "seq": 37,
+  "date": "2026-12-29",
+  "cat": "method",
+  "ind": "rail",
+  "u0": 55,
+  "seed": "daily-2026-12-29-method-6-rail-55",
+  "slug": "daily-20261229-method-7",
+  "title_zh": "55kV 轨道交通牵引供电试验升压曲线的记录规范",
+  "title_en": "Recording the voltage ramp for 55 kV Rail Transit Traction tests"
+ },
+ {
+  "seq": 38,
+  "date": "2026-12-29",
+  "cat": "fault",
+  "ind": "military",
+  "u0": 50,
+  "seed": "daily-2026-12-29-fault-7-military-50",
+  "slug": "daily-20261229-fault-8",
+  "title_zh": "军工与航天局放试验异常：从50kV升压曲线读故障",
+  "title_en": "Reading faults from the ramp curve in Defence & Aerospace PD tests at 50 kV"
+ },
+ {
+  "seq": 39,
+  "date": "2026-12-29",
+  "cat": "procurement",
+  "ind": "transformer",
+  "u0": 110,
+  "seed": "daily-2026-12-29-procurement-8-transformer-110",
+  "slug": "daily-20261229-procurement-9",
+  "title_zh": "110kV 电力变压器试验系统到货验收的实测项目",
+  "title_en": "Acceptance measurements on delivery of a 110 kV Power Transformer system"
+ },
+ {
+  "seq": 40,
+  "date": "2026-12-29",
+  "cat": "operation",
+  "ind": "generator",
+  "u0": 13.8,
+  "seed": "daily-2026-12-29-operation-9-generator-13.8",
+  "slug": "daily-20261229-operation-10",
+  "title_zh": "汽轮与水轮发电机局放试验数据归档与追溯方法",
+  "title_en": "Archiving and traceability of Turbo & Hydro Generator PD test data"
  }
 ]
