@@ -438,5 +438,115 @@
   "slug": "daily-20261229-operation-10",
   "title_zh": "汽轮与水轮发电机局放试验数据归档与追溯方法",
   "title_en": "Archiving and traceability of Turbo & Hydro Generator PD test data"
+ },
+ {
+  "seq": 41,
+  "date": "2026-12-30",
+  "cat": "selection",
+  "ind": "xlpe",
+  "u0": 3.6,
+  "seed": "daily-2026-12-30-selection-0-xlpe-3.6",
+  "slug": "daily-20261230-selection-1",
+  "title_zh": "交联电缆局放试验电源：按3.6kV试品电容定容量的四步算法",
+  "title_en": "Sizing a PD-free supply for XLPE Cable at 3.6 kV: a four-step method"
+ },
+ {
+  "seq": 42,
+  "date": "2026-12-30",
+  "cat": "method",
+  "ind": "ctpt",
+  "u0": 24,
+  "seed": "daily-2026-12-30-method-1-ctpt-24",
+  "slug": "daily-20261230-method-2",
+  "title_zh": "24kV 互感器耐压与局放同测的接线校核",
+  "title_en": "Wiring check when 24 kV Instrument Transformer withstand and PD run together"
+ },
+ {
+  "seq": 43,
+  "date": "2026-12-30",
+  "cat": "fault",
+  "ind": "motor",
+  "u0": 10,
+  "seed": "daily-2026-12-30-fault-2-motor-10",
+  "slug": "daily-20261230-fault-3",
+  "title_zh": "高压电机局放试验数据离散度大怎么处理",
+  "title_en": "Handling scattered readings in HV Motor PD tests"
+ },
+ {
+  "seq": 44,
+  "date": "2026-12-30",
+  "cat": "procurement",
+  "ind": "reactor",
+  "u0": 110,
+  "seed": "daily-2026-12-30-procurement-3-reactor-110",
+  "slug": "daily-20261230-procurement-4",
+  "title_zh": "110kV 电抗器试验设备采购的常见争议点",
+  "title_en": "Common disputes when buying 110 kV Reactor test equipment"
+ },
+ {
+  "seq": 45,
+  "date": "2026-12-30",
+  "cat": "operation",
+  "ind": "nuclear",
+  "u0": 220,
+  "seed": "daily-2026-12-30-operation-4-nuclear-220",
+  "slug": "daily-20261230-operation-5",
+  "title_zh": "核电与常规岛局放试验设备的年度保养清单",
+  "title_en": "Annual maintenance list for Nuclear & Conventional Island PD test equipment"
+ },
+ {
+  "seq": 46,
+  "date": "2026-12-30",
+  "cat": "selection",
+  "ind": "xlpe",
+  "u0": 26,
+  "seed": "daily-2026-12-30-selection-5-xlpe-26",
+  "slug": "daily-20261230-selection-6",
+  "title_zh": "交联电缆局放试验电源的容量上限被什么限制",
+  "title_en": "What limits the upper capacity of a XLPE Cable PD test supply"
+ },
+ {
+  "seq": 47,
+  "date": "2026-12-30",
+  "cat": "method",
+  "ind": "ctpt",
+  "u0": 12,
+  "seed": "daily-2026-12-30-method-6-ctpt-12",
+  "slug": "daily-20261230-method-7",
+  "title_zh": "互感器局放试验报告里必须写清的六个数据",
+  "title_en": "Six numbers every Instrument Transformer PD report must state"
+ },
+ {
+  "seq": 48,
+  "date": "2026-12-30",
+  "cat": "fault",
+  "ind": "motor",
+  "u0": 10,
+  "seed": "daily-2026-12-30-fault-7-motor-10",
+  "slug": "daily-20261230-fault-8",
+  "title_zh": "10kV 高压电机试验中局放量突增的定位思路",
+  "title_en": "Locating a PD step increase during 10 kV HV Motor testing"
+ },
+ {
+  "seq": 49,
+  "date": "2026-12-30",
+  "cat": "procurement",
+  "ind": "reactor",
+  "u0": 110,
+  "seed": "daily-2026-12-30-procurement-8-reactor-110",
+  "slug": "daily-20261230-procurement-9",
+  "title_zh": "电抗器局放试验设备合同里的交付边界",
+  "title_en": "Defining the delivery boundary for Reactor PD test equipment"
+ },
+ {
+  "seq": 50,
+  "date": "2026-12-30",
+  "cat": "operation",
+  "ind": "nuclear",
+  "u0": 220,
+  "seed": "daily-2026-12-30-operation-9-nuclear-220",
+  "slug": "daily-20261230-operation-10",
+  "title_zh": "220kV 核电与常规岛试验设备的运输与就位注意",
+  "title_en": "Transport and siting of 220 kV Nuclear & Conventional Island test equipment"
  }
 ]
