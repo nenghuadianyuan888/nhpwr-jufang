@@ -548,5 +548,115 @@
   "slug": "daily-20261230-operation-10",
   "title_zh": "220kV 核电与常规岛试验设备的运输与就位注意",
   "title_en": "Transport and siting of 220 kV Nuclear & Conventional Island test equipment"
+ },
+ {
+  "seq": 51,
+  "date": "2026-12-31",
+  "cat": "selection",
+  "ind": "bushing",
+  "u0": 72.5,
+  "seed": "daily-2026-12-31-selection-0-bushing-72.5",
+  "slug": "daily-20261231-selection-1",
+  "title_zh": "72.5kV 绝缘子与套管局放试验，直出式与谐振式的成本差在哪",
+  "title_en": "Direct HV versus series resonance for Bushing & Insulator PD tests at 72.5 kV"
+ },
+ {
+  "seq": 52,
+  "date": "2026-12-31",
+  "cat": "method",
+  "ind": "pv",
+  "u0": 110,
+  "seed": "daily-2026-12-31-method-1-pv-110",
+  "slug": "daily-20261231-method-2",
+  "title_zh": "光伏与风电局放试验中分压器与耦合电容的配合",
+  "title_en": "Matching divider and coupling capacitor for PV & Wind PD tests"
+ },
+ {
+  "seq": 53,
+  "date": "2026-12-31",
+  "cat": "fault",
+  "ind": "lab",
+  "u0": 200,
+  "seed": "daily-2026-12-31-fault-2-lab-200",
+  "slug": "daily-20261231-fault-3",
+  "title_zh": "200kV 高校与科研实验室试验中途停机的复现与记录",
+  "title_en": "Reproducing and recording an aborted 200 kV University & Research Lab test"
+ },
+ {
+  "seq": 54,
+  "date": "2026-12-31",
+  "cat": "procurement",
+  "ind": "gis",
+  "u0": 550,
+  "seed": "daily-2026-12-31-procurement-3-gis-550",
+  "slug": "daily-20261231-procurement-4",
+  "title_zh": "GIS 组合电器局放试验系统采购：技术协议的关键条款",
+  "title_en": "Key clauses in a GIS Switchgear PD test system contract"
+ },
+ {
+  "seq": 55,
+  "date": "2026-12-31",
+  "cat": "operation",
+  "ind": "switchgear",
+  "u0": 40.5,
+  "seed": "daily-2026-12-31-operation-4-switchgear-40.5",
+  "slug": "daily-20261231-operation-5",
+  "title_zh": "40.5kV 高压开关柜试验前后试品的放电与接地",
+  "title_en": "Discharging and earthing before and after 40.5 kV HV Switchgear tests"
+ },
+ {
+  "seq": 56,
+  "date": "2026-12-31",
+  "cat": "selection",
+  "ind": "bushing",
+  "u0": 40.5,
+  "seed": "daily-2026-12-31-selection-5-bushing-40.5",
+  "slug": "daily-20261231-selection-6",
+  "title_zh": "40.5kV 绝缘子与套管局放试验：一体机能否替代分体配置",
+  "title_en": "One-box or two-box configuration for 40.5 kV Bushing & Insulator PD testing"
+ },
+ {
+  "seq": 57,
+  "date": "2026-12-31",
+  "cat": "method",
+  "ind": "pv",
+  "u0": 220,
+  "seed": "daily-2026-12-31-method-6-pv-220",
+  "slug": "daily-20261231-method-7",
+  "title_zh": "220kV 光伏与风电局放试验的环境条件修正方法",
+  "title_en": "Correcting ambient conditions in 220 kV PV & Wind PD tests"
+ },
+ {
+  "seq": 58,
+  "date": "2026-12-31",
+  "cat": "fault",
+  "ind": "lab",
+  "u0": 200,
+  "seed": "daily-2026-12-31-fault-7-lab-200",
+  "slug": "daily-20261231-fault-8",
+  "title_zh": "高校与科研实验室局放试验：背景噪声与真实放电的五分法",
+  "title_en": "Five ways to separate background noise from real discharge in University & Research Lab"
+ },
+ {
+  "seq": 59,
+  "date": "2026-12-31",
+  "cat": "procurement",
+  "ind": "gis",
+  "u0": 550,
+  "seed": "daily-2026-12-31-procurement-8-gis-550",
+  "slug": "daily-20261231-procurement-9",
+  "title_zh": "550kV GIS 组合电器试验系统质保与备件条款",
+  "title_en": "Warranty and spares clauses for 550 kV GIS Switchgear test systems"
+ },
+ {
+  "seq": 60,
+  "date": "2026-12-31",
+  "cat": "operation",
+  "ind": "switchgear",
+  "u0": 24,
+  "seed": "daily-2026-12-31-operation-9-switchgear-24",
+  "slug": "daily-20261231-operation-10",
+  "title_zh": "高压开关柜局放试验的应急预案与常见处置",
+  "title_en": "Emergency response for HV Switchgear PD testing"
  }
 ]
