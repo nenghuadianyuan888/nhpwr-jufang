@@ -658,5 +658,115 @@
   "slug": "daily-20261231-operation-10",
   "title_zh": "高压开关柜局放试验的应急预案与常见处置",
   "title_en": "Emergency response for HV Switchgear PD testing"
+ },
+ {
+  "seq": 61,
+  "date": "2027-01-01",
+  "cat": "selection",
+  "ind": "military",
+  "u0": 100,
+  "seed": "daily-2027-01-01-selection-0-military-100",
+  "slug": "daily-20270101-selection-1",
+  "title_zh": "给军工与航天配局放电源：容量、频率下限与过载三个数怎么定",
+  "title_en": "Capacity, frequency floor and overload: three numbers for Defence & Aerospace PD supplies"
+ },
+ {
+  "seq": 62,
+  "date": "2027-01-01",
+  "cat": "method",
+  "ind": "transformer",
+  "u0": 500,
+  "seed": "daily-2027-01-01-method-1-transformer-500",
+  "slug": "daily-20270101-method-2",
+  "title_zh": "500kV 电力变压器局放试验的抗干扰布线与接地",
+  "title_en": "Wiring and earthing against interference in 500 kV Power Transformer PD tests"
+ },
+ {
+  "seq": 63,
+  "date": "2027-01-01",
+  "cat": "fault",
+  "ind": "generator",
+  "u0": 18,
+  "seed": "daily-2027-01-01-fault-2-generator-18",
+  "slug": "daily-20270101-fault-3",
+  "title_zh": "汽轮与水轮发电机局放试验接地回路故障的现场判断",
+  "title_en": "Judging earth path faults on site during Turbo & Hydro Generator PD tests"
+ },
+ {
+  "seq": 64,
+  "date": "2027-01-01",
+  "cat": "procurement",
+  "ind": "capacitor",
+  "u0": 11,
+  "seed": "daily-2027-01-01-procurement-3-capacitor-11",
+  "slug": "daily-20270101-procurement-4",
+  "title_zh": "11kV 并联电容器试验设备招标参数的设定边界",
+  "title_en": "Setting tender parameters for 11 kV Shunt Capacitor test equipment"
+ },
+ {
+  "seq": 65,
+  "date": "2027-01-01",
+  "cat": "operation",
+  "ind": "rail",
+  "u0": 110,
+  "seed": "daily-2027-01-01-operation-4-rail-110",
+  "slug": "daily-20270101-operation-5",
+  "title_zh": "轨道交通牵引供电局放试验室的环境与接地维护",
+  "title_en": "Hall environment and earthing upkeep for Rail Transit Traction PD testing"
+ },
+ {
+  "seq": 66,
+  "date": "2027-01-01",
+  "cat": "selection",
+  "ind": "military",
+  "u0": 100,
+  "seed": "daily-2027-01-01-selection-5-military-100",
+  "slug": "daily-20270101-selection-6",
+  "title_zh": "军工与航天局放电源 Q 值与励磁容量的换算表怎么用",
+  "title_en": "Using circuit Q to size excitation for Defence & Aerospace PD supplies"
+ },
+ {
+  "seq": 67,
+  "date": "2027-01-01",
+  "cat": "method",
+  "ind": "transformer",
+  "u0": 220,
+  "seed": "daily-2027-01-01-method-6-transformer-220",
+  "slug": "daily-20270101-method-7",
+  "title_zh": "电力变压器局放试验：220kV 下测量系统的搭建顺序",
+  "title_en": "Power Transformer PD test at 220 kV: the order to build the measuring circuit"
+ },
+ {
+  "seq": 68,
+  "date": "2027-01-01",
+  "cat": "fault",
+  "ind": "generator",
+  "u0": 15.75,
+  "seed": "daily-2027-01-01-fault-7-generator-15.75",
+  "slug": "daily-20270101-fault-8",
+  "title_zh": "15.75kV 汽轮与水轮发电机试验电源保护动作的排查顺序",
+  "title_en": "Troubleshooting supply protection trips in 15.75 kV Turbo & Hydro Generator tests"
+ },
+ {
+  "seq": 69,
+  "date": "2027-01-01",
+  "cat": "procurement",
+  "ind": "capacitor",
+  "u0": 11,
+  "seed": "daily-2027-01-01-procurement-8-capacitor-11",
+  "slug": "daily-20270101-procurement-9",
+  "title_zh": "并联电容器局放电源采购：背景局放指标怎么写才可验收",
+  "title_en": "Writing a verifiable background PD clause for Shunt Capacitor supplies"
+ },
+ {
+  "seq": 70,
+  "date": "2027-01-01",
+  "cat": "operation",
+  "ind": "rail",
+  "u0": 220,
+  "seed": "daily-2027-01-01-operation-9-rail-220",
+  "slug": "daily-20270101-operation-10",
+  "title_zh": "220kV 轨道交通牵引供电试验设备的绝缘监督周期",
+  "title_en": "Insulation supervision intervals for 220 kV Rail Transit Traction test equipment"
  }
 ]
