@@ -768,5 +768,115 @@
   "slug": "daily-20270101-operation-10",
   "title_zh": "220kV 轨道交通牵引供电试验设备的绝缘监督周期",
   "title_en": "Insulation supervision intervals for 220 kV Rail Transit Traction test equipment"
+ },
+ {
+  "seq": 71,
+  "date": "2027-01-02",
+  "cat": "selection",
+  "ind": "motor",
+  "u0": 11,
+  "seed": "daily-2027-01-02-selection-0-motor-11",
+  "slug": "daily-20270102-selection-1",
+  "title_zh": "高压电机无局放电源选型：从试验大纲倒推设备参数",
+  "title_en": "Choosing a PD-free supply for HV Motor from the test procedure backwards"
+ },
+ {
+  "seq": 72,
+  "date": "2027-01-02",
+  "cat": "method",
+  "ind": "reactor",
+  "u0": 220,
+  "seed": "daily-2027-01-02-method-1-reactor-220",
+  "slug": "daily-20270102-method-2",
+  "title_zh": "电抗器局放试验：脉冲电流法的量程与灵敏度设置",
+  "title_en": "Range and sensitivity settings for the pulse current method on Reactor"
+ },
+ {
+  "seq": 73,
+  "date": "2027-01-02",
+  "cat": "fault",
+  "ind": "nuclear",
+  "u0": 6.6,
+  "seed": "daily-2027-01-02-fault-2-nuclear-6.6",
+  "slug": "daily-20270102-fault-3",
+  "title_zh": "6.6kV 核电与常规岛试验后试品复测的比对要点",
+  "title_en": "Re-test comparison points after a 6.6 kV Nuclear & Conventional Island test"
+ },
+ {
+  "seq": 74,
+  "date": "2027-01-02",
+  "cat": "procurement",
+  "ind": "xlpe",
+  "u0": 64,
+  "seed": "daily-2027-01-02-procurement-3-xlpe-64",
+  "slug": "daily-20270102-procurement-4",
+  "title_zh": "交联电缆局放电源供应商比价：五项拆分法",
+  "title_en": "Five-line comparison when XLPE Cable PD supply quotes differ"
+ },
+ {
+  "seq": 75,
+  "date": "2027-01-02",
+  "cat": "operation",
+  "ind": "ctpt",
+  "u0": 24,
+  "seed": "daily-2027-01-02-operation-4-ctpt-24",
+  "slug": "daily-20270102-operation-5",
+  "title_zh": "24kV 互感器试验人员的资格与复训要求",
+  "title_en": "Competence and refresher requirements for 24 kV Instrument Transformer test staff"
+ },
+ {
+  "seq": 76,
+  "date": "2027-01-02",
+  "cat": "selection",
+  "ind": "motor",
+  "u0": 11,
+  "seed": "daily-2027-01-02-selection-5-motor-11",
+  "slug": "daily-20270102-selection-6",
+  "title_zh": "11kV 高压电机试验设备的一次性配置思路",
+  "title_en": "A one-pass equipment list for 11 kV HV Motor PD testing"
+ },
+ {
+  "seq": 77,
+  "date": "2027-01-02",
+  "cat": "method",
+  "ind": "reactor",
+  "u0": 220,
+  "seed": "daily-2027-01-02-method-6-reactor-220",
+  "slug": "daily-20270102-method-7",
+  "title_zh": "220kV 电抗器局放测量的校准与复核流程",
+  "title_en": "Calibration and re-check routine for 220 kV Reactor PD measurement"
+ },
+ {
+  "seq": 78,
+  "date": "2027-01-02",
+  "cat": "fault",
+  "ind": "nuclear",
+  "u0": 6.6,
+  "seed": "daily-2027-01-02-fault-7-nuclear-6.6",
+  "slug": "daily-20270102-fault-8",
+  "title_zh": "核电与常规岛局放试验谐振点找不到的六种原因",
+  "title_en": "Six reasons a Nuclear & Conventional Island PD circuit will not find resonance"
+ },
+ {
+  "seq": 79,
+  "date": "2027-01-02",
+  "cat": "procurement",
+  "ind": "xlpe",
+  "u0": 6,
+  "seed": "daily-2027-01-02-procurement-8-xlpe-6",
+  "slug": "daily-20270102-procurement-9",
+  "title_zh": "6kV 交联电缆试验设备的总拥有成本测算",
+  "title_en": "Total cost of ownership for 6 kV XLPE Cable test equipment"
+ },
+ {
+  "seq": 80,
+  "date": "2027-01-02",
+  "cat": "operation",
+  "ind": "ctpt",
+  "u0": 12,
+  "seed": "daily-2027-01-02-operation-9-ctpt-12",
+  "slug": "daily-20270102-operation-10",
+  "title_zh": "互感器局放试验现场作业的安全管控要点",
+  "title_en": "Safety control points for on-site Instrument Transformer PD testing"
  }
 ]
